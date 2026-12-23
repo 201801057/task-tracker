@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groundwork: tasks and pages</title>
+<meta name="description" content="Projects, tasks, cycles and pages in one place. Your data stays in your browser.">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside id="side" aria-label="Workspace"></aside>
+<div id="scrim"></div>
+<main id="main" tabindex="-1"></main>
+<aside id="panel" aria-label="Task details" hidden></aside>
+<dialog id="dialog"></dialog>
+<dialog id="palette" aria-label="Search and commands"><input id="palette-input" type="text" placeholder="Search tasks, pages and commands" autocomplete="off" aria-label="Search tasks, pages and commands"><div id="palette-list"></div></dialog>
+<div id="toast" role="status" hidden><span></span><button type="button">Undo</button></div>
+<input id="file" type="file" accept=".json,application/json" hidden>
+<script src="logic.js"></script>
+<script src="ui.js"></script>
+<script src="editor.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
